@@ -3,222 +3,65 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#102a35">
-  <title>Care Clinic | Clinic Information System</title>
+  <meta name="theme-color" content="#173b63">
+  <meta name="description" content="Care Clinic project website with clinic information and sample services.">
+  <title>Care Clinic | Home</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
 </head>
-<body>
-<div class="app-shell">
-  <aside class="sidebar" aria-label="Main navigation">
-    <div class="brand">
-      <div class="brand-mark" aria-hidden="true">C+</div>
-      <div>
-        <div class="brand-name">Care Clinic</div>
-        <div class="brand-sub">Information System</div>
+<body class="site-page">
+  <header class="site-header">
+    <div class="site-container site-header-inner">
+      <a class="site-brand" href="index.html" aria-label="Care Clinic home">
+        <span class="site-brand-mark" aria-hidden="true">C+</span>
+        <span><span class="site-brand-name">Care Clinic</span><span class="site-brand-caption">Community healthcare</span></span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="hours.html">Clinic Hours</a>
+        <a href="contact.html">Contact</a></nav>
+      <div class="site-header-actions">
+        <a class="site-button" href="system.html">Management System</a>
+        <button class="site-menu-toggle" type="button" data-menu-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation">☰</button>
       </div>
     </div>
-
-    <div class="nav-label">Workspace</div>
-    <nav class="nav-list">
-      <button class="nav-button active" type="button" data-page="dashboard" aria-current="page">
-        <span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="11" width="7" height="10" rx="1.5"/><rect x="3" y="14" width="8" height="7" rx="1.5"/></svg></span>
-        Overview
-      </button>
-      <button class="nav-button" type="button" data-page="patients">
-        <span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c.5-3.4 2.5-5.2 6-5.2s5.5 1.8 6 5.2"/><path d="M17 8h4M19 6v4M17 15.5c2.1.4 3.4 1.9 4 4.5"/></svg></span>
-        Patient Records
-      </button>
-      <button class="nav-button" type="button" data-page="visits">
-        <span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M7 2v4M17 2v4M3 9h18M8 13h3M8 17h7"/></svg></span>
-        Visit Records &amp; Billing
-      </button>
-    </nav>
-
-    <div class="sidebar-bottom">
-      <div class="mode-tag"><span class="mode-dot"></span> Local demonstration</div>
-      <div class="sidebar-note">New records are saved automatically in this browser on this device. This prototype is not connected to a shared clinic database.</div>
+  </header>
+  <main class="site-main">
+    <div class="site-container">
+<section class="site-hero">
+  <div>
+    <div class="site-eyebrow">Care Clinic · Community healthcare</div>
+    <h1 class="site-title">Practical healthcare information for the community.</h1>
+    <p class="site-lead">Care Clinic is presented as a small community clinic that provides basic healthcare information and services for families. This website introduces the clinic, its sample services, operating hours, and contact details.</p>
+    <div class="site-hero-actions">
+      <a class="site-button" href="services.html">Explore services</a>
+      <a class="site-button secondary" href="contact.html">Contact information</a>
     </div>
-  </aside>
-
-  <div class="main-area">
-    <header class="topbar">
-      <div>
-        <div class="topbar-label">Care Clinic workspace</div>
-        <div class="topbar-title" id="topbar-title">Overview</div>
-      </div>
-      <div class="topbar-right">
-        <span class="date-label" id="current-date"></span>
-        <span class="demo-pill" title="Records are saved automatically in this browser on this device">SAVED ON THIS DEVICE</span>
-      </div>
-    </header>
-
-    <main>
-      <section id="page-dashboard" class="page-view">
-        <div class="page-head">
-          <div>
-            <div class="eyebrow">Clinic operations</div>
-            <h1>Dashboard overview</h1>
-            <p class="page-description">A current summary of patient registrations, clinic visits, and billing.</p>
-          </div>
-          <button class="button" type="button" data-open="visit-dialog">＋ Record a visit</button>
-        </div>
-
-        <div class="kpi-grid">
-          <article class="kpi-card">
-            <div class="kpi-top"><span class="kpi-label">Total patients</span><span class="kpi-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c.5-3.4 2.5-5.2 6-5.2s5.5 1.8 6 5.2M17 8h4M19 6v4"/></svg></span></div>
-            <div class="kpi-value" id="kpi-patients">0</div><div class="kpi-note">Registered patient profiles</div>
-          </article>
-          <article class="kpi-card">
-            <div class="kpi-top"><span class="kpi-label">Total visits</span><span class="kpi-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M7 2v4M17 2v4M3 9h18M8 13h3M8 17h7"/></svg></span></div>
-            <div class="kpi-value" id="kpi-visits">0</div><div class="kpi-note">Recorded clinic encounters</div>
-          </article>
-          <article class="kpi-card">
-            <div class="kpi-top"><span class="kpi-label">Total bills</span><span class="kpi-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="2.5" width="16" height="19" rx="2"/><path d="M8 7h8M8 11h8M8 15h3M15 15h1"/></svg></span></div>
-            <div class="kpi-value" id="kpi-billed">₱0.00</div><div class="kpi-note">Consultation fees + laboratory fees</div>
-          </article>
-          <article class="kpi-card">
-            <div class="kpi-top"><span class="kpi-label">Outstanding balance</span><span class="kpi-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6h18v13H3zM3 10h18M7 15h4"/><path d="M17 3v4"/></svg></span></div>
-            <div class="kpi-value" id="kpi-balance">₱0.00</div><div class="kpi-note">Amount not yet collected</div>
-          </article>
-        </div>
-
-        <div class="dashboard-grid">
-          <section class="panel">
-            <div class="panel-head"><div><h2 class="panel-title">Visits by department</h2><div class="panel-subtitle">Distribution of recorded visits</div></div></div>
-            <div class="panel-body" id="department-chart"></div>
-          </section>
-          <section class="panel">
-            <div class="panel-head"><div><h2 class="panel-title">Payment status</h2><div class="panel-subtitle">Based on each visit's remaining balance</div></div></div>
-            <div class="panel-body">
-              <div class="status-list" id="payment-summary"></div>
-              <div class="collection-box">
-                <div class="collection-line"><span>Amount collected</span><strong id="amount-collected">₱0.00</strong></div>
-                <div class="collection-line"><span>Total outstanding</span><strong id="amount-outstanding">₱0.00</strong></div>
-              </div>
-            </div>
-          </section>
-        </div>
-
-        <section class="panel">
-          <div class="panel-head">
-            <div><h2 class="panel-title">Recent visit records</h2><div class="panel-subtitle">Latest entries in the visit register</div></div>
-            <button class="button secondary small" type="button" data-go="visits">View all visits →</button>
-          </div>
-          <div class="table-wrap">
-            <table>
-              <thead><tr><th>Visit ID</th><th>Patient</th><th>Visit date</th><th>Department</th><th>Total bill</th><th>Status</th></tr></thead>
-              <tbody id="recent-visits"></tbody>
-            </table>
-          </div>
-        </section>
-        <div class="notice">Records are saved automatically in this browser on this device and remain after refresh. They are not shared with other devices or clinic staff. Clearing browser or site data can erase them. Use fictional test records only until a secure shared database, authentication, access controls, and backups are implemented.</div>
-      </section>
-
-      <section id="page-patients" class="page-view" hidden>
-        <div class="page-head">
-          <div>
-            <div class="eyebrow">Records management</div>
-            <h1>Patient records</h1>
-            <p class="page-description">Register patients and find their basic profile information.</p>
-          </div>
-          <button class="button" type="button" data-open="patient-dialog">＋ Add patient</button>
-        </div>
-        <section class="panel section-panel">
-          <div class="toolbar">
-            <div class="search-box"><span class="search-symbol" aria-hidden="true">⌕</span><input class="field-control" id="patient-search" type="search" placeholder="Search ID, patient name, or contact number" aria-label="Search patient records"></div>
-            <span class="muted" id="patient-count" style="font-size:11px"></span>
-          </div>
-          <div class="table-wrap">
-            <table>
-              <thead><tr><th>Patient ID</th><th>Patient name</th><th>Sex</th><th>Age</th><th>Registration date</th><th>Contact number</th></tr></thead>
-              <tbody id="patients-table"></tbody>
-            </table>
-          </div>
-          <div class="table-meta">Patient fields follow the Patient Records sheet in the workbook.</div>
-        </section>
-      </section>
-
-      <section id="page-visits" class="page-view" hidden>
-        <div class="page-head">
-          <div>
-            <div class="eyebrow">Encounters and payments</div>
-            <h1>Visit records &amp; billing</h1>
-            <p class="page-description">Record a patient visit, calculate the bill, and track payments and balances.</p>
-          </div>
-          <button class="button" type="button" data-open="visit-dialog">＋ Record a visit</button>
-        </div>
-        <section class="panel section-panel">
-          <div class="toolbar">
-            <div class="search-box"><span class="search-symbol" aria-hidden="true">⌕</span><input class="field-control" id="visit-search" type="search" placeholder="Search visit, patient, doctor, or reason" aria-label="Search visit records"></div>
-            <select class="field-control filter-control" id="department-filter" aria-label="Filter by department"><option value="">All departments</option></select>
-            <select class="field-control filter-control" id="status-filter" aria-label="Filter by payment status"><option value="">All payment statuses</option><option>Paid</option><option>Partial</option><option>Unpaid</option></select>
-          </div>
-          <div class="table-wrap">
-            <table style="min-width:1050px">
-              <thead><tr><th>Visit ID</th><th>Patient</th><th>Date</th><th>Department</th><th>Doctor</th><th>Reason for visit</th><th>Total bill</th><th>Paid</th><th>Balance</th><th>Status</th><th>Action</th></tr></thead>
-              <tbody id="visits-table"></tbody>
-            </table>
-          </div>
-          <div class="table-meta" id="visit-count"></div>
-        </section>
-      </section>
-
-      <div class="footer">Care Clinic Information System · Browser demonstration interface</div>
-    </main>
   </div>
-</div>
-
-<dialog id="patient-dialog" aria-labelledby="patient-dialog-title">
-  <div class="modal-head">
-    <div><h2 id="patient-dialog-title">Register a patient</h2><p>Enter the patient's basic registration details.</p></div>
-    <button class="close-button" type="button" data-close aria-label="Close dialog">×</button>
+  <div class="site-hero-art"><img src="assets/clinic-illustration.svg" alt="Illustration of a community clinic building with a medical cross"></div>
+</section>
+<div class="site-notice">Academic demonstration: Care Clinic details, sample prices, and management records are presented for the CC 111 final project. They are not a confirmed operating medical facility or a substitute for professional medical advice.</div>
+<section class="site-section">
+  <div class="site-section-heading"><div class="site-eyebrow">Clinic services</div><h2>Basic services in one place</h2><p>Explore the sample departments represented in the clinic information workbook.</p></div>
+  <div class="site-feature-grid">
+    <article class="site-feature"><img src="assets/general-medicine.svg" alt=""><h3>General Medicine</h3><p>General consultations and basic health assessments for common concerns.</p></article>
+    <article class="site-feature"><img src="assets/pediatrics.svg" alt=""><h3>Pediatrics</h3><p>Sample department information for children's healthcare consultations.</p></article>
+    <article class="site-feature"><img src="assets/laboratory.svg" alt=""><h3>Laboratory Services</h3><p>Laboratory-related services recorded separately in sample visit billing.</p></article>
   </div>
-  <form class="modal-form" id="patient-form">
-    <div class="form-grid">
-      <div class="form-field"><label for="patient-first">First name *</label><input class="field-control" id="patient-first" name="first" required maxlength="60"></div>
-      <div class="form-field"><label for="patient-last">Last name *</label><input class="field-control" id="patient-last" name="last" required maxlength="60"></div>
-      <div class="form-field"><label for="patient-sex">Sex *</label><select class="field-control" id="patient-sex" name="sex" required><option value="">Select</option><option>Female</option><option>Male</option><option>Other</option></select></div>
-      <div class="form-field"><label for="patient-age">Age *</label><input class="field-control" id="patient-age" name="age" type="number" min="0" max="120" step="1" required></div>
-      <div class="form-field"><label for="patient-date">Registration date *</label><input class="field-control" id="patient-date" name="registered" type="date" required></div>
-      <div class="form-field"><label for="patient-contact">Contact number *</label><input class="field-control" id="patient-contact" name="contact" type="tel" inputmode="tel" required maxlength="20" placeholder="09XXXXXXXXX"></div>
+</section>
+<section class="site-section site-two-column">
+  <div class="site-panel"><h2>Clinic information</h2><p>Read about the clinic's background, sample service list, and operating schedule.</p><p><a class="site-inline-link" href="about.html">Learn about Care Clinic →</a></p></div>
+  <div class="site-panel"><h2>Need the management demonstration?</h2><p>The management page demonstrates patient registration, visit records, and billing calculations using browser-local sample data.</p><p><a class="site-inline-link" href="system.html">Open the management system →</a></p></div>
+</section></div>
+  </main>
+  <footer class="site-footer">
+    <div class="site-container site-footer-inner">
+      <p>© <span data-current-year></span> Care Clinic · Academic project demonstration<br>Use fictional records only. This website is not a live medical service.</p>
+      <nav class="site-footer-links" aria-label="Footer navigation">
+        <a href="about.html">About</a><a href="services.html">Services</a><a href="hours.html">Clinic Hours</a><a href="contact.html">Contact</a><a href="system.html">Management System</a>
+      </nav>
     </div>
-    <div class="modal-actions"><button class="button secondary" type="button" data-close>Cancel</button><button class="button" type="submit">Save patient</button></div>
-  </form>
-</dialog>
-
-<dialog id="visit-dialog" aria-labelledby="visit-dialog-title">
-  <div class="modal-head">
-    <div><h2 id="visit-dialog-title">Record a clinic visit</h2><p>Billing totals and payment status are calculated automatically.</p></div>
-    <button class="close-button" type="button" data-close aria-label="Close dialog">×</button>
-  </div>
-  <form class="modal-form" id="visit-form">
-    <div class="form-grid">
-      <div class="form-field full"><label for="visit-patient">Patient *</label><select class="field-control" id="visit-patient" name="patientId" required></select></div>
-      <div class="form-field"><label for="visit-date">Visit date *</label><input class="field-control" id="visit-date" name="date" type="date" required></div>
-      <div class="form-field"><label for="visit-department">Department *</label><select class="field-control" id="visit-department" name="department" required><option value="">Select department</option><option>General Medicine</option><option>Pediatrics</option><option>Dental</option><option>Dermatology</option></select></div>
-      <div class="form-field"><label for="visit-doctor">Doctor *</label><input class="field-control" id="visit-doctor" name="doctor" required maxlength="80" placeholder="Doctor's name"></div>
-      <div class="form-field"><label for="visit-reason">Reason for visit *</label><input class="field-control" id="visit-reason" name="reason" required maxlength="140"></div>
-      <div class="form-field"><label for="visit-consultation">Consultation fee (₱) *</label><input class="field-control" id="visit-consultation" name="consultationFee" type="number" min="0" step="0.01" value="0" required></div>
-      <div class="form-field"><label for="visit-lab">Laboratory fee (₱)</label><input class="field-control" id="visit-lab" name="labFee" type="number" min="0" step="0.01" value="0"></div>
-      <div class="form-field full"><label for="visit-paid">Initial amount paid (₱)</label><input class="field-control" id="visit-paid" name="paid" type="number" min="0" step="0.01" value="0"><div class="form-help">The amount paid cannot be greater than the total bill.</div></div>
-    </div>
-    <div class="modal-actions"><button class="button secondary" type="button" data-close>Cancel</button><button class="button" type="submit">Save visit</button></div>
-  </form>
-</dialog>
-
-<dialog id="payment-dialog" aria-labelledby="payment-dialog-title">
-  <div class="modal-head">
-    <div><h2 id="payment-dialog-title">Record a payment</h2><p id="payment-description">Add a payment to this visit's billing record.</p></div>
-    <button class="close-button" type="button" data-close aria-label="Close dialog">×</button>
-  </div>
-  <form class="modal-form" id="payment-form">
-    <input type="hidden" id="payment-visit-id">
-    <div class="form-field"><label for="payment-amount">Additional payment (₱) *</label><input class="field-control" id="payment-amount" type="number" min="0.01" step="0.01" required></div>
-    <div class="form-help" id="payment-balance-help" style="margin-top:8px"></div>
-    <div class="modal-actions"><button class="button secondary" type="button" data-close>Cancel</button><button class="button" type="submit">Save payment</button></div>
-  </form>
-</dialog>
-
-<script src="script.js" defer></script>
+  </footer>
 </body>
 </html>
