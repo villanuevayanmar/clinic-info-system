@@ -2,6 +2,12 @@
 
 A lightweight clinic information system prototype built with plain HTML, CSS, and JavaScript. It has no external library or build step.
 
+## Project files
+
+- `index.html` — page structure and forms.
+- `styles.css` — layout, colors, tables, dialogs, and responsive styles.
+- `script.js` — dashboard rendering, patient and visit management, billing calculations, and browser storage.
+
 ## Modules
 
 - **Dashboard** — patient totals, visit totals, billed amounts, balances, department distribution, and payment status.
@@ -14,9 +20,13 @@ Patient records, visit records, and payments are saved automatically in the brow
 
 Storage is local to that browser profile and site address. It is **not shared** with other staff, browsers, or devices. Clearing the browser's site data can permanently remove these records. Changing the site address (for example, moving between a GitHub Pages URL and a different hosting domain) also uses a separate storage area.
 
-## Run
+## Run locally
 
-Open `index.html` in a browser, or serve the repository as a static website. No package installation is required.
+Open `index.html` in a browser, or serve the repository as a static website. No package installation or build command is required.
+
+## Deploy on Vercel
+
+Import this GitHub repository into Vercel and use the default settings for a static site. The root directory is the repository root; no build command or output directory is needed. Pushes to the configured production branch can trigger automatic deployments.
 
 ## Important limitations
 
