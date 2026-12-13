@@ -1,33 +1,37 @@
 # Care Clinic Information System
 
-A lightweight clinic information system prototype built with plain HTML, CSS, and JavaScript. It has no external library or build step.
+A CC 111 academic project website built with plain HTML, CSS, and JavaScript. It has no framework, external library, build command, or paid service requirement.
 
-## Project files
+## Website pages
 
-- `index.html` — page structure and forms.
-- `styles.css` — layout, colors, tables, dialogs, and responsive styles.
-- `script.js` — dashboard rendering, patient and visit management, billing calculations, and browser storage.
+The project now includes the five informational website pages required by the assignment, plus the management demonstration:
 
-## Modules
+- `index.html` — Home
+- `about.html` — About Care Clinic and the project
+- `services.html` — Sample departments and illustrative consultation fees
+- `hours.html` — Sample operating schedule and location
+- `contact.html` — Contact information and a client-side sample contact form
+- `system.html` — Clinic management dashboard: patient records, visit records, and billing
 
-- **Dashboard** — patient totals, visit totals, billed amounts, balances, department distribution, and payment status.
-- **Patient Records** — register and search patient profiles.
-- **Visit Records & Billing** — record clinic visits, calculate fees and balances, and add payments.
+## External assets and scripts
+
+- `styles.css` — shared external stylesheet for all pages.
+- `site.js` — mobile navigation and sample contact-form validation.
+- `script.js` — management dashboard behavior and browser storage.
+- `assets/` — local SVG illustrations used by the informational pages.
 
 ## Local data storage
 
-Patient records, visit records, and payments are saved automatically in the browser's `localStorage` when a record is added or updated. They remain after a page refresh or when the site is reopened in the same browser profile and at the same site address.
+The management dashboard stores patient and visit records in the current browser's `localStorage`. Data remains after refresh in the same browser profile and on the same site origin. It is not shared across staff, browsers, devices, or different site origins. Clearing site data can remove it.
 
-Storage is local to that browser profile and site address. It is **not shared** with other staff, browsers, or devices. Clearing the browser's site data can permanently remove these records. Changing the site address (for example, moving between a GitHub Pages URL and a different hosting domain) also uses a separate storage area.
+The contact form is a demonstration only. It validates entries in the browser and displays a local confirmation. It does not transmit, email, or store submitted messages.
 
-## Run locally
+## Run
 
-Open `index.html` in a browser, or serve the repository as a static website. No package installation or build command is required.
+Open `index.html` through a static web server or deploy the repository as a static website. No package installation or build step is required.
 
-## Deploy on Vercel
+## Academic and safety limitations
 
-Import this GitHub repository into Vercel and use the default settings for a static site. The root directory is the repository root; no build command or output directory is needed. Pushes to the configured production branch can trigger automatic deployments.
+The clinic, services, prices, schedule, and contact details are sample academic content. Confirm all real-world details before publication. Use fictional records only.
 
-## Important limitations
-
-This is a frontend prototype, not a production clinic system. It has no login, role-based access, server database, encryption layer, automatic backup, or multi-user synchronization. Browser `localStorage` is not appropriate for real patient or medical records. Use fictional test data only until a secure backend and proper privacy/security controls are implemented.
+The management page is a frontend demonstration, not a production clinic system. It has no authentication, role-based access, server database, encryption, automatic backup, or multi-user synchronization. Do not enter real patient or medical information.
