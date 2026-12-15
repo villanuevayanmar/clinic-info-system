@@ -1,37 +1,21 @@
 # Care Clinic Website
 
-A CC 111 academic project website built with plain HTML, CSS, and JavaScript. The public website follows the original **Care Clinic — Community Healthcare** proposal as a responsive, one-page informational website.
+Responsive five-page static website for the CC 111 Clinic Information System project. Built with HTML, external CSS, and vanilla JavaScript.
 
-## Five website sections
+## Five required pages
+- `index.html` — Home page and links to all information pages.
+- `about.html` — Clinic background, mission, and vision.
+- `services.html` — Service descriptions, sample-fee table, and SVG illustrations.
+- `hours.html` — Weekly schedule table and external Google Maps hyperlink.
+- `contact.html` — Sample contact details and validated sample contact form.
 
-- `#home` — Welcome message, clinic name, banner illustration, and main links.
-- `#about` — Clinic background, mission, vision, and sample clinic hours.
-- `#services` — Table of sample clinic services and illustrative fees.
-- `#doctors` — Fictional sample doctor profiles, fields, and schedules.
-- `#contact` — Sample address, phone, email, Google Maps link, and client-side contact form.
+All five pages share `styles.css` and `site.js`. Mobile navigation collapses on small screens and closes after a page is selected. Local SVG images are in `assets/`.
 
-The top navigation jumps to sections on the same page. The layout supports desktop and mobile screens.
+## Other files
+- `system.html` and `script.js` — Separate local management-system demonstration retained for classroom demonstration; it is not one of the five informational pages.
 
-## Files
-
-- `index.html` — Complete one-page public website.
-- `styles.css` — Shared styles for the public website and retained management demonstration.
-- `site.js` — Mobile navigation, year display, and sample contact-form validation.
-- `system.html` and `script.js` — Retained standalone local management-system demonstration; not part of the five-section public website proposal and not linked from its navigation.
-- `assets/` — Local SVG illustrations.
-
-## Contact form and data limitations
-
-The contact form validates entries in the browser and displays a local confirmation. It does not transmit, email, or store messages.
-
-The standalone management demonstration stores records in the current browser's `localStorage`. It is not shared across staff, browsers, devices, or site origins. Clearing site data can remove records.
-
-## Academic and safety limitations
-
-Clinic services, fees, hours, contact details, and doctor profiles are sample academic content. Doctor names and schedules are fictional. Confirm all real-world details before publication. Use fictional records only.
-
-The management demonstration is not a production clinic system. It has no authentication, role-based access, server database, encryption, automatic backup, or multi-user synchronization. Do not enter real patient or medical information.
+## Limitations and safe use
+This is an academic demonstration, not a production medical service. Clinic address, phone, email, fees, and hours are sample content and must be verified before real-world use. The contact form validates in the browser only; it does not transmit or store messages. The management demo stores records in the current browser's localStorage and has no authentication, server database, encryption, backup, or multi-user synchronization. Do not enter real patient or medical information.
 
 ## Run
-
-Open `index.html` through a static web server or deploy the repository as a static website. No package installation or build step is required.
+Open `index.html` through any static web server or deploy the repository as a static website. No package installation or build step is required.
