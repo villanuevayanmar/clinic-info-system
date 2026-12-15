@@ -1,24 +1,22 @@
-# Care Clinic Information System
+# CTU Naga Medical Clinic Information System (CTU-NCMIS)
 
-A CC 111 academic project website built with plain HTML, CSS, and JavaScript. It has no framework, external library, build command, or paid service requirement.
+A CC 111 academic project website built with plain HTML, CSS, and JavaScript. The public-facing website title is **CTU Naga Medical Clinic — Clinic Information Portal**. It has no framework, external library, build command, or paid service requirement.
 
 ## Website pages
 
-The project now includes the five informational website pages required by the assignment, plus the management demonstration:
-
 - `index.html` — Home
-- `about.html` — About Care Clinic and the project
+- `about.html` — About the clinic and project
 - `services.html` — Sample departments and illustrative consultation fees
 - `hours.html` — Sample operating schedule and location
 - `contact.html` — Contact information and a client-side sample contact form
-- `system.html` — Clinic management dashboard: patient records, visit records, and billing
+- `system.html` — Local management demonstration: patient records, visit records, and billing
 
 ## External assets and scripts
 
-- `styles.css` — shared external stylesheet for all pages.
+- `styles.css` — shared external stylesheet.
 - `site.js` — mobile navigation and sample contact-form validation.
 - `script.js` — management dashboard behavior and browser storage.
-- `assets/` — local SVG illustrations used by the informational pages.
+- `assets/` — local SVG illustrations.
 
 ## Local data storage
 
@@ -32,6 +30,8 @@ Open `index.html` through a static web server or deploy the repository as a stat
 
 ## Academic and safety limitations
 
-The clinic, services, prices, schedule, and contact details are sample academic content. Confirm all real-world details before publication. Use fictional records only.
+The clinic services, prices, schedule, and contact details are sample academic content. Confirm all real-world details before publication. Use fictional records only.
 
 The management page is a frontend demonstration, not a production clinic system. It has no authentication, role-based access, server database, encryption, automatic backup, or multi-user synchronization. Do not enter real patient or medical information.
+
+The existing `careClinic_*` browser-storage keys are intentionally retained so previously saved demonstration records are not lost by the branding update.
