@@ -1,37 +1,37 @@
-# CTU Naga Medical Clinic Information System (CTU-NCMIS)
+# Care Clinic Website
 
-A CC 111 academic project website built with plain HTML, CSS, and JavaScript. The public-facing website title is **CTU Naga Medical Clinic — Clinic Information Portal**. It has no framework, external library, build command, or paid service requirement.
+A CC 111 academic project website built with plain HTML, CSS, and JavaScript. The public website follows the original **Care Clinic — Community Healthcare** proposal as a responsive, one-page informational website.
 
-## Website pages
+## Five website sections
 
-- `index.html` — Home
-- `about.html` — About the clinic and project
-- `services.html` — Sample departments and illustrative consultation fees
-- `hours.html` — Sample operating schedule and location
-- `contact.html` — Contact information and a client-side sample contact form
-- `system.html` — Local management demonstration: patient records, visit records, and billing
+- `#home` — Welcome message, clinic name, banner illustration, and main links.
+- `#about` — Clinic background, mission, vision, and sample clinic hours.
+- `#services` — Table of sample clinic services and illustrative fees.
+- `#doctors` — Fictional sample doctor profiles, fields, and schedules.
+- `#contact` — Sample address, phone, email, Google Maps link, and client-side contact form.
 
-## External assets and scripts
+The top navigation jumps to sections on the same page. The layout supports desktop and mobile screens.
 
-- `styles.css` — shared external stylesheet.
-- `site.js` — mobile navigation and sample contact-form validation.
-- `script.js` — management dashboard behavior and browser storage.
-- `assets/` — local SVG illustrations.
+## Files
 
-## Local data storage
+- `index.html` — Complete one-page public website.
+- `styles.css` — Shared styles for the public website and retained management demonstration.
+- `site.js` — Mobile navigation, year display, and sample contact-form validation.
+- `system.html` and `script.js` — Retained standalone local management-system demonstration; not part of the five-section public website proposal and not linked from its navigation.
+- `assets/` — Local SVG illustrations.
 
-The management dashboard stores patient and visit records in the current browser's `localStorage`. Data remains after refresh in the same browser profile and on the same site origin. It is not shared across staff, browsers, devices, or different site origins. Clearing site data can remove it.
+## Contact form and data limitations
 
-The contact form is a demonstration only. It validates entries in the browser and displays a local confirmation. It does not transmit, email, or store submitted messages.
+The contact form validates entries in the browser and displays a local confirmation. It does not transmit, email, or store messages.
+
+The standalone management demonstration stores records in the current browser's `localStorage`. It is not shared across staff, browsers, devices, or site origins. Clearing site data can remove records.
+
+## Academic and safety limitations
+
+Clinic services, fees, hours, contact details, and doctor profiles are sample academic content. Doctor names and schedules are fictional. Confirm all real-world details before publication. Use fictional records only.
+
+The management demonstration is not a production clinic system. It has no authentication, role-based access, server database, encryption, automatic backup, or multi-user synchronization. Do not enter real patient or medical information.
 
 ## Run
 
 Open `index.html` through a static web server or deploy the repository as a static website. No package installation or build step is required.
-
-## Academic and safety limitations
-
-The clinic services, prices, schedule, and contact details are sample academic content. Confirm all real-world details before publication. Use fictional records only.
-
-The management page is a frontend demonstration, not a production clinic system. It has no authentication, role-based access, server database, encryption, automatic backup, or multi-user synchronization. Do not enter real patient or medical information.
-
-The existing `careClinic_*` browser-storage keys are intentionally retained so previously saved demonstration records are not lost by the branding update.
