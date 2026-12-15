@@ -407,3 +407,24 @@
 @media (max-width: 740px) {
   .site-nav .site-nav-system { display: block; }
 }
+
+
+/* One-page Care Clinic proposal layout */
+.site-one-page { padding-top: 34px; }
+.site-anchor-section { scroll-margin-top: 92px; }
+.site-one-page .site-hero { padding-top: 12px; }
+.site-one-page .site-section { margin-top: 62px; }
+.site-subheading { margin-top: 22px !important; }
+.site-doctor-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.site-doctor { display: flex; align-items: flex-start; gap: 14px; padding: 19px; border: 1px solid #dce4ed; border-radius: 8px; background: white; }
+.site-doctor-avatar { width: 46px; height: 46px; flex: 0 0 46px; display: grid; place-items: center; border-radius: 50%; background: #edf4fb; color: #245f9e; font-size: 12px; font-weight: 800; }
+.site-doctor h3 { margin: 2px 0 6px; color: #203b58; font-size: 14px; }
+.site-doctor p { margin: 3px 0; color: #68788a; font-size: 11px; line-height: 1.5; }
+.site-doctor .site-doctor-field { margin-bottom: 8px; color: #245f9e; font-weight: 750; }
+.site-one-page .site-section-heading h2 { font-size: 25px; }
+.site-one-page .site-panel h2.site-subheading { font-size: 13px; }
+@media (max-width: 740px) {
+  .site-doctor-grid { grid-template-columns: 1fr; }
+  .site-anchor-section { scroll-margin-top: 145px; }
+  .site-one-page .site-section { margin-top: 46px; }
+}
