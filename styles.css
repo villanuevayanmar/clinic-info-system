@@ -401,3 +401,9 @@
   .site-form-field.full { grid-column: auto; }
   .site-image-row { grid-template-columns: 86px minmax(0,1fr); gap: 12px; }
 }
+
+/* Keep the management workspace reachable from the mobile navigation. */
+.site-nav .site-nav-system { display: none; }
+@media (max-width: 740px) {
+  .site-nav .site-nav-system { display: block; }
+}
