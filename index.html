@@ -4,62 +4,164 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#173b63">
-  <meta name="description" content="CTU Naga Medical Clinic project website with clinic information and sample services.">
-  <title>CTU Naga Medical Clinic | Home</title>
+  <meta name="description" content="Care Clinic informational website: clinic background, services, fictional sample doctors, hours, and contact information.">
+  <title>Care Clinic | Community Healthcare</title>
   <link rel="stylesheet" href="styles.css">
   <script src="site.js" defer></script>
 </head>
 <body class="site-page">
   <header class="site-header">
     <div class="site-container site-header-inner">
-      <a class="site-brand" href="index.html" aria-label="CTU Naga Medical Clinic home">
-        <span class="site-brand-mark" aria-hidden="true">CTU</span>
-        <span><span class="site-brand-name">CTU Naga Medical Clinic</span><span class="site-brand-caption">Clinic Information Portal</span></span>
+      <a class="site-brand" href="#home" aria-label="Care Clinic home">
+        <span class="site-brand-mark" aria-hidden="true">C+</span>
+        <span><span class="site-brand-name">Care Clinic</span><span class="site-brand-caption">Community Healthcare</span></span>
       </a>
-      <nav class="site-nav" id="site-nav" aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a>
-        <a href="about.html">About</a>
-        <a href="services.html">Services</a>
-        <a href="hours.html">Clinic Hours</a>
-        <a href="contact.html">Contact</a><a class="site-nav-system" href="system.html">Management System</a></nav>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#home" aria-current="page">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#doctors">Doctors</a>
+        <a href="#contact">Contact</a>
+      </nav>
       <div class="site-header-actions">
-        <a class="site-button" href="system.html">Management System</a>
-        <button class="site-menu-toggle" type="button" data-menu-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+        <button class="site-menu-toggle" type="button" data-menu-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation">☰</button>
       </div>
     </div>
   </header>
-  <main class="site-main">
+
+  <main class="site-main site-one-page">
     <div class="site-container">
-<section class="site-hero">
-  <div>
-    <div class="site-eyebrow">CTU Naga Medical Clinic · Clinic Information Portal</div>
-    <h1 class="site-title">Practical healthcare information for the community.</h1>
-    <p class="site-lead">CTU Naga Medical Clinic is presented as a small community clinic that provides basic healthcare information and services for families. This website introduces the clinic, its sample services, operating hours, and contact details.</p>
-    <div class="site-hero-actions">
-      <a class="site-button" href="services.html">Explore services</a>
-      <a class="site-button secondary" href="contact.html">Contact information</a>
+      <section class="site-hero site-anchor-section" id="home">
+        <div>
+          <div class="site-eyebrow">Care Clinic · Community Healthcare</div>
+          <h1 class="site-title">Practical healthcare information for the community.</h1>
+          <p class="site-lead">Welcome to Care Clinic. Find clinic information, explore available services, review our sample doctor schedules, and check how to get in touch.</p>
+          <div class="site-hero-actions">
+            <a class="site-button" href="#services">View services</a>
+            <a class="site-button secondary" href="#contact">Contact the clinic</a>
+          </div>
+        </div>
+        <div class="site-hero-art"><img src="assets/clinic-illustration.svg" alt="Illustration of a community clinic building with a medical cross"></div>
+      </section>
+
+      <div class="site-notice">Academic project demonstration. Clinic details and doctor profiles are sample content for the CC 111 project. Verify all information before real-world use. The contact form demonstrates browser-side validation only; it does not send or store messages.</div>
+
+      <section class="site-section site-anchor-section" id="about">
+        <div class="site-section-heading">
+          <div class="site-eyebrow">About Care Clinic</div>
+          <h2>A community clinic focused on accessible information</h2>
+          <p>This project presents clinic information in one place so students, employees, and visitors can find basic details without navigating separate pages.</p>
+        </div>
+        <div class="site-two-column">
+          <article class="site-panel">
+            <h2>Our background</h2>
+            <p>Care Clinic is presented as a community healthcare clinic serving the Naga City area. The website organizes information about the clinic, its services, doctors, schedule, and contact details.</p>
+            <h2 class="site-subheading">Our mission</h2>
+            <p>To make essential clinic information clear and accessible to the community.</p>
+            <h2 class="site-subheading">Our vision</h2>
+            <p>To provide an organized and reliable source of basic clinic information that can be maintained as clinic details change.</p>
+          </article>
+          <article class="site-panel">
+            <h2>Clinic hours</h2>
+            <div class="site-table-wrap">
+              <table class="site-table">
+                <thead><tr><th>Day</th><th>Operating hours</th></tr></thead>
+                <tbody>
+                  <tr><td>Monday – Friday</td><td>8:00 AM – 5:00 PM</td></tr>
+                  <tr><td>Saturday</td><td>8:00 AM – 12:00 PM</td></tr>
+                  <tr><td>Sunday</td><td>Not specified</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="site-footnote">Sample schedule from the project draft. Confirm actual operating hours before visiting.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="site-section site-anchor-section" id="services">
+        <div class="site-section-heading">
+          <div class="site-eyebrow">Clinic services</div>
+          <h2>Services offered</h2>
+          <p>The following table demonstrates how visitors can review the clinic's service information.</p>
+        </div>
+        <div class="site-table-wrap">
+          <table class="site-table">
+            <thead><tr><th>Service</th><th>Description</th><th>Sample fee</th></tr></thead>
+            <tbody>
+              <tr><td>General Consultation</td><td>Basic consultation for common health concerns.</td><td>₱500</td></tr>
+              <tr><td>Pediatric Consultation</td><td>Consultation for children's health concerns.</td><td>₱600</td></tr>
+              <tr><td>Dental Consultation</td><td>Initial dental assessment and consultation.</td><td>₱700</td></tr>
+              <tr><td>Dermatology Consultation</td><td>Assessment of common skin concerns.</td><td>₱800</td></tr>
+              <tr><td>Laboratory Services</td><td>Laboratory tests as requested during a visit.</td><td>Varies by test</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="site-footnote">All fees are fictional examples for the project and are not confirmed clinic prices.</p>
+      </section>
+
+      <section class="site-section site-anchor-section" id="doctors">
+        <div class="site-section-heading">
+          <div class="site-eyebrow">Medical team</div>
+          <h2>Doctors and schedules</h2>
+          <p>Fictional sample profiles included to demonstrate how doctor information and availability can be presented.</p>
+        </div>
+        <div class="site-doctor-grid">
+          <article class="site-doctor">
+            <div class="site-doctor-avatar" aria-hidden="true">DR</div>
+            <div><h3>Dr. Alex Reyes</h3><p class="site-doctor-field">General Medicine</p><p>Monday – Wednesday</p><p>8:00 AM – 12:00 PM</p></div>
+          </article>
+          <article class="site-doctor">
+            <div class="site-doctor-avatar" aria-hidden="true">DR</div>
+            <div><h3>Dr. Maria Santos</h3><p class="site-doctor-field">Pediatrics</p><p>Tuesday – Thursday</p><p>1:00 PM – 5:00 PM</p></div>
+          </article>
+          <article class="site-doctor">
+            <div class="site-doctor-avatar" aria-hidden="true">DR</div>
+            <div><h3>Dr. John Cruz</h3><p class="site-doctor-field">Dental Care</p><p>Friday – Saturday</p><p>8:00 AM – 12:00 PM</p></div>
+          </article>
+        </div>
+        <p class="site-footnote">Doctor names, specialties, and schedules above are fictional examples, not actual staff information.</p>
+      </section>
+
+      <section class="site-section site-anchor-section" id="contact">
+        <div class="site-section-heading">
+          <div class="site-eyebrow">Get in touch</div>
+          <h2>Contact Care Clinic</h2>
+          <p>Use the sample details below for the website demonstration. Confirm the clinic's current contact information before relying on it.</p>
+        </div>
+        <div class="site-contact-grid">
+          <section class="site-panel">
+            <h2>Clinic contact details</h2>
+            <div class="site-contact-item"><strong>Address</strong><span>Central Poblacion, City of Naga, Cebu</span></div>
+            <div class="site-contact-item"><strong>Phone</strong><a href="tel:+639937196314">0993 719 6314</a></div>
+            <div class="site-contact-item"><strong>Email</strong><a href="mailto:dentalclinic@ctunaga.com">dentalclinic@ctunaga.com</a></div>
+            <div class="site-contact-item"><strong>Map</strong><a href="https://www.google.com/maps/search/?api=1&query=Central+Poblacion%2C+City+of+Naga%2C+Cebu" target="_blank" rel="noopener noreferrer">Find the clinic area on Google Maps ↗</a></div>
+            <p class="site-footnote">Contact details are sample values copied from the project draft and are not independently verified.</p>
+          </section>
+          <section class="site-panel">
+            <h2>Sample contact form</h2>
+            <p>Complete the fields to demonstrate form input and validation. This form does not transmit or save messages.</p>
+            <form class="site-form" id="contact-form">
+              <div class="site-form-grid">
+                <div class="site-form-field"><label for="contact-name">Full name *</label><input id="contact-name" name="name" required maxlength="80" autocomplete="name"></div>
+                <div class="site-form-field"><label for="contact-email">Email address *</label><input id="contact-email" name="email" type="email" required maxlength="120" autocomplete="email"></div>
+                <div class="site-form-field full"><label for="contact-subject">Subject *</label><input id="contact-subject" name="subject" required maxlength="120"></div>
+                <div class="site-form-field full"><label for="contact-message">Message *</label><textarea id="contact-message" name="message" required maxlength="1000"></textarea></div>
+              </div>
+              <button class="site-button" type="submit">Submit sample message</button>
+              <p class="site-form-status" id="contact-status" role="status" aria-live="polite"></p>
+            </form>
+            <p class="site-footnote">The confirmation is local to this browser. No message is sent or stored.</p>
+          </section>
+        </div>
+      </section>
     </div>
-  </div>
-  <div class="site-hero-art"><img src="assets/clinic-illustration.svg" alt="Illustration of a community clinic building with a medical cross"></div>
-</section>
-<div class="site-notice">Academic demonstration: CTU Naga Medical Clinic details, sample prices, and management records are presented for the CC 111 final project. They are not a confirmed operating medical facility or a substitute for professional medical advice.</div>
-<section class="site-section">
-  <div class="site-section-heading"><div class="site-eyebrow">Clinic services</div><h2>Basic services in one place</h2><p>Explore the sample departments represented in the clinic information workbook.</p></div>
-  <div class="site-feature-grid">
-    <article class="site-feature"><img src="assets/general-medicine.svg" alt=""><h3>General Medicine</h3><p>General consultations and basic health assessments for common concerns.</p></article>
-    <article class="site-feature"><img src="assets/pediatrics.svg" alt=""><h3>Pediatrics</h3><p>Sample department information for children's healthcare consultations.</p></article>
-    <article class="site-feature"><img src="assets/laboratory.svg" alt=""><h3>Laboratory Services</h3><p>Laboratory-related services recorded separately in sample visit billing.</p></article>
-  </div>
-</section>
-<section class="site-section site-two-column">
-  <div class="site-panel"><h2>Clinic information</h2><p>Read about the clinic's background, sample service list, and operating schedule.</p><p><a class="site-inline-link" href="about.html">Learn about CTU Naga Medical Clinic →</a></p></div>
-  <div class="site-panel"><h2>Need the management demonstration?</h2><p>The management page demonstrates patient registration, visit records, and billing calculations using browser-local sample data.</p><p><a class="site-inline-link" href="system.html">Open the management system →</a></p></div>
-</section></div>
   </main>
+
   <footer class="site-footer">
     <div class="site-container site-footer-inner">
-      <p>© <span data-current-year></span> CTU Naga Medical Clinic · Academic project demonstration<br>Use fictional records only. This website is not a live medical service.</p>
+      <p>© <span data-current-year></span> Care Clinic · CC 111 academic project<br>Sample information only. This is not a live medical service.</p>
       <nav class="site-footer-links" aria-label="Footer navigation">
-        <a href="about.html">About</a><a href="services.html">Services</a><a href="hours.html">Clinic Hours</a><a href="contact.html">Contact</a><a href="system.html">Management System</a>
+        <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#doctors">Doctors</a><a href="#contact">Contact</a>
       </nav>
     </div>
   </footer>
